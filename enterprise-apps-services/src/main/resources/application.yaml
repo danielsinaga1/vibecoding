@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: enterprise-apps-services
+
+server:
+  port: 8080
+
+app:
+  jwt:
+    # Base64-encoded secret (min. 256 bit) — override via env var in production
+    secret: ${JWT_SECRET:ZW50ZXJwcmlzZS1hcHBzLXNlcnZpY2VzLWRldi1zZWNyZXQta2V5LWNoYW5nZS1tZS1pbi1wcm9kdWN0aW9u}
+    expiration-ms: 3600000
